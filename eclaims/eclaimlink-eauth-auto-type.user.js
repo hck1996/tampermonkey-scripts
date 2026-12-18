@@ -1,16 +1,16 @@
 // ==UserScript==
 // @name         eClaimLink: Auto-set Authorization Type
-// @namespace    https://github.com/YOUR_USER/YOUR_REPO
+// @namespace    https://github.com/hck1996/tampermonkey-scripts
 // @version      1.0.0
 // @description  On eAuth PR.aspx, automatically sets the Type dropdown to 2.
-// @author       YOUR_USER
-// @homepageURL  https://github.com/YOUR_USER/YOUR_REPO
+// @author       hck1996
+// @homepageURL  https://github.com/hck1996/tampermonkey-scripts
 // @match        https://apps.eclaimlink.ae/eAuth/PR.aspx*
 // @run-at       document-start
 // @noframes
 // @grant        none
-// @updateURL    https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/eclaimlink-eauth-auto-type.user.js
-// @downloadURL  https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/eclaimlink-eauth-auto-type.user.js
+// @updateURL    https://raw.githubusercontent.com/hck1996/tampermonkey-scripts/main/eclaims/eclaimlink-eauth-auto-type.user.js
+// @downloadURL  https://raw.githubusercontent.com/hck1996/tampermonkey-scripts/main/eclaims/eclaimlink-eauth-auto-type.user.js
 // ==/UserScript==
 
 (() => {
